@@ -134,7 +134,7 @@ pip install .
 From your PC (not the server), run:
 
 ```sh
-ansible-playbook playbooks/site.yml --ask-become-pass -v
+ansible-playbook playbooks/site.yml --ask-pass --ask-become-pass -v
 ```
 
 When prompted, enter your server password (the one you set during the OS installation).
